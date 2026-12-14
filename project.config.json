@@ -2,7 +2,7 @@
   "miniprogramRoot": "dist/",
   "compileType": "miniprogram",
   "projectname": "mashang-xinao-taro",
-  "appid": "wx4e7c3a7fa176c3a2",
+  "appid": "wxac58ed8db1341da8",
   "setting": {
     "es6": false,
     "postcss": false,
