@@ -350,14 +350,14 @@ export default function Index() {
                 <View className='notice-p'>三本是一个体系：两本讲、一本练。配套这个试跑器——书上的代码可以直接粘进来跑。</View>
 
                 <View className='notice-h'>怎么获取</View>
-                <View className='notice-p'>👉 想要这套教程？在微信里搜索公众号「码上信奥」，关注后私信「教程」，就会告诉你获取方式。</View>
+                <View className='notice-p'>👉 想要这套教程？在微信里搜索公众号「马上信奥」，关注后私信「教程」，就会告诉你获取方式。</View>
             </View>
             )}
 
             {welcomeOpen && (
                 <View className='welcome-mask' onClick={() => setWelcomeOpen(false)}>
                     <View className='welcome-card' onClick={(e) => e.stopPropagation()}>
-                        <View className='welcome-title'>码上信奥 C++ 试跑器</View>
+                        <View className='welcome-title'>马上信奥 C++ 试跑器</View>
                         <View className='welcome-sub'>不用装任何软件，打开就能写 C++，点一下就能跑。</View>
                         <View className='welcome-section'>三步跑起来</View>
                         <View className='welcome-step'>
