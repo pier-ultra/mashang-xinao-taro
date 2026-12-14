@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { View, Text, Button, Textarea } from '@tarojs/components'
-import Taro from '@tarojs/taro'
+import Taro, { useShareAppMessage, useShareTimeline } from '@tarojs/taro'
 import JSCPP, { type CppDebugger, type DebugVar } from '../../../engine/lib/commonjs'
 import { EXAMPLES } from '../../examples'
 import './index.scss'
@@ -25,6 +25,15 @@ export default function Index() {
     const [dbgStmt, setDbgStmt] = useState('')
     const [dbgVars, setDbgVars] = useState<DebugVar[]>([])
     const [dbgExit, setDbgExit] = useState<number | null>(null)
+
+    // 开启右上角菜单的「转发给朋友」「分享到朋友圈」，同时点亮「复制链接」
+    useShareAppMessage(() => ({
+        title: loadedIdx >= 0
+            ? `马上小信奥：${EXAMPLES[loadedIdx].name} —— 粘贴代码，点一下就出结果`
+            : '马上小信奥 C++ 试跑器：不用装软件，点一下就出结果',
+        path: '/pages/index/index'
+    }))
+    useShareTimeline(() => ({ title: '马上小信奥 C++ 试跑器：粘贴代码，点一下就出结果' }))
 
     // 进入时展示欢迎指引弹层（自制弹层，排版可控：步骤分条、层次分明）
     const [welcomeOpen, setWelcomeOpen] = useState(true)
@@ -357,7 +366,7 @@ export default function Index() {
             {welcomeOpen && (
                 <View className='welcome-mask' onClick={() => setWelcomeOpen(false)}>
                     <View className='welcome-card' onClick={(e) => e.stopPropagation()}>
-                        <View className='welcome-title'>马上信奥 C++ 试跑器</View>
+                        <View className='welcome-title'>马上小信奥 C++ 试跑器</View>
                         <View className='welcome-sub'>不用装任何软件，打开就能写 C++，点一下就能跑。</View>
                         <View className='welcome-section'>三步跑起来</View>
                         <View className='welcome-step'>

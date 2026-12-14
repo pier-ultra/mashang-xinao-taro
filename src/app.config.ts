@@ -5,7 +5,7 @@ export default defineAppConfig({
     window: {
         backgroundTextStyle: 'light',
         navigationBarBackgroundColor: '#fff',
-        navigationBarTitleText: '马上信奥',
+        navigationBarTitleText: '马上小信奥',
         navigationBarTextStyle: 'black'
     }
 })

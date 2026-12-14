@@ -1,3 +1,3 @@
 export default definePageConfig({
-    navigationBarTitleText: '马上信奥'
+    navigationBarTitleText: '马上小信奥'
 })

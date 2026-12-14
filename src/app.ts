@@ -5,7 +5,7 @@ import './app.scss'
 
 function App({ children }: PropsWithChildren) {
     useLaunch(() => {
-        console.log('马上信奥 跨端版启动')
+        console.log('马上小信奥 跨端版启动')
     })
 
     // children 是将要会渲染的页面

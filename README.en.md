@@ -1,4 +1,4 @@
-# MaShang XinAo · C++ Playground (Taro, cross-platform)
+# MaShang XiaoXinAo · C++ Playground (Taro, cross-platform)
 
 A **purely front-end** C++ interpreter playground built with Taro, targeting **WeChat Mini Program** (the same codebase can also build H5). Open it, write code, press **Run** — results in seconds, no compiler to install, and your code never leaves the device.
 

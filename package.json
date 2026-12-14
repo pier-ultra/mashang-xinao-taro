@@ -2,7 +2,7 @@
   "name": "mashang-xinao-taro",
   "version": "1.0.0",
   "private": true,
-  "description": "马上信奥 跨端版（Taro + React，主适配微信小程序）",
+  "description": "马上小信奥 跨端版（Taro + React，主适配微信小程序）",
   "templateInfo": {
     "name": "default",
     "typescript": true,
