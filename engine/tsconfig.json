@@ -1,0 +1,26 @@
+{
+    "compilerOptions": {
+        "module": "commonjs",
+        "target": "es6",
+        "outDir": "lib",
+        "lib": [
+            "es6"
+        ],
+        "sourceMap": true,
+        "rootDir": "src",
+        "allowJs": true,
+        "noImplicitAny": true,
+        "skipLibCheck": true
+    },
+    "exclude": [
+        "node_modules",
+        "lib",
+        "dist",
+        ".vscode-test",
+        ".eslintrc.js",
+        "Gruntfile.js"
+    ],
+    "include": [
+        "src"
+    ]
+}

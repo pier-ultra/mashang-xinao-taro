@@ -1,25 +1,19 @@
 {
     "compilerOptions": {
+        "target": "es2017",
         "module": "commonjs",
-        "target": "es6",
-        "outDir": "lib",
-        "lib": [
-            "es6"
-        ],
-        "sourceMap": true,
-        "rootDir": "src",
+        "moduleResolution": "node",
+        "jsx": "react-jsx",
+        "lib": ["es2017", "dom"],
+        "types": ["node", "webpack-env"],
+        "strict": true,
         "allowJs": true,
-        "noImplicitAny": true
+        "noEmit": true,
+        "skipLibCheck": true,
+        "esModuleInterop": true,
+        "resolveJsonModule": true,
+        "isolatedModules": true
     },
-    "exclude": [
-        "node_modules",
-        "lib",
-        "dist",
-        ".vscode-test",
-        ".eslintrc.js",
-        "Gruntfile.js"
-    ],
-    "include": [
-        "src"
-    ]
+    "include": ["src", "config", "babel.config.js"],
+    "exclude": ["engine", "dist", "node_modules"]
 }

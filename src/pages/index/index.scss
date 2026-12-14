@@ -1,0 +1,421 @@
+.page {
+    padding: 24rpx;
+    box-sizing: border-box;
+}
+
+/* 顶部一句话定位 */
+.tagline {
+    font-size: 24rpx;
+    color: #1e5fd6;
+    background: #eaf2ff;
+    border: 1rpx solid #d4e3ff;
+    border-radius: 12rpx;
+    padding: 16rpx 20rpx;
+    text-align: center;
+    margin-bottom: 8rpx;
+}
+
+/* 示例下拉框：触发行 + 展开列表 */
+.ex-select {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18rpx 24rpx;
+    background: #fff;
+    border: 1rpx solid #d0d7de;
+    border-radius: 12rpx;
+}
+
+.ex-select-label {
+    font-size: 26rpx;
+    color: #333;
+}
+
+.ex-select-arrow {
+    font-size: 20rpx;
+    color: #8c959f;
+}
+
+.ex-list {
+    margin-top: 8rpx;
+    background: #fff;
+    border: 1rpx solid #d0d7de;
+    border-radius: 12rpx;
+    overflow: hidden;
+}
+
+.ex-item {
+    padding: 16rpx 24rpx;
+    border-bottom: 1rpx solid #eef1f4;
+}
+
+.ex-item:last-child {
+    border-bottom: none;
+}
+
+.ex-item-name {
+    font-size: 26rpx;
+    color: #333;
+}
+
+.ex-item-desc {
+    margin-top: 4rpx;
+    font-size: 22rpx;
+    color: #8c959f;
+}
+
+.ex-item-on .ex-item-name {
+    color: #1f6feb;
+    font-weight: bold;
+}
+
+.ex-item-on {
+    background: #eaf2ff;
+}
+
+/* 选中示例的一句话说明（下拉框下方） */
+.ex-desc {
+    margin-top: 10rpx;
+    font-size: 22rpx;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.section-title {
+    font-size: 28rpx;
+    font-weight: bold;
+    color: #333;
+    margin: 24rpx 0 12rpx;
+}
+
+/* 代码编辑器：行号列 + 自动增高输入区，行高一致保证对齐 */
+.code-editor {
+    position: relative;
+    display: flex;
+    width: 100%;
+    background: #fbfcfd;
+    border: 1rpx solid #d0d7de;
+    border-radius: 12rpx;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* 调试模式下当前执行行的高亮条（位置由内联 style 计算） */
+.cur-line-hl {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 40rpx;
+    background: rgba(255, 213, 79, 0.35);
+    pointer-events: none;
+    z-index: 5;
+}
+
+.line-gutter {
+    flex-shrink: 0;
+    min-width: 64rpx;
+    padding: 16rpx 0;
+    background: #eef1f4;
+    text-align: right;
+    border-right: 1rpx solid #e1e5ea;
+}
+
+.line-num {
+    height: 40rpx;
+    line-height: 40rpx;
+    padding-right: 12rpx;
+    font-family: Consolas, Menlo, monospace;
+    font-size: 22rpx;
+    color: #8c959f;
+}
+
+/* 调试中：当前行的行号 */
+.line-num-cur {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.code-input,
+.stdin-input {
+    width: 100%;
+    background: #fff;
+    border-radius: 12rpx;
+    padding: 16rpx;
+    box-sizing: border-box;
+    font-family: Consolas, Menlo, monospace;
+    font-size: 26rpx;
+    line-height: 1.5;
+}
+
+.code-input {
+    flex: 1;
+    min-height: 320rpx;
+    padding: 16rpx 16rpx 16rpx 12rpx;
+    background: transparent;
+    border-radius: 0;
+    line-height: 40rpx;
+}
+
+.stdin-input {
+    height: 120rpx;
+}
+
+/* 运行 / 调试按钮行 */
+.btn-row {
+    display: flex;
+    gap: 20rpx;
+    margin-top: 28rpx;
+}
+
+.btn-row .run-btn,
+.btn-row .debug-btn {
+    flex: 1;
+}
+
+/* 调试面板 */
+.debug-panel {
+    margin-top: 24rpx;
+    background: #f6f8fa;
+    border: 1rpx solid #d0d7de;
+    border-radius: 12rpx;
+    padding: 20rpx;
+    box-sizing: border-box;
+}
+
+.debug-title {
+    font-size: 26rpx;
+    font-weight: bold;
+    color: #92400e;
+}
+
+.debug-stmt {
+    margin: 12rpx 0;
+    padding: 12rpx;
+    background: #fff7ed;
+    border-radius: 8rpx;
+    font-family: Consolas, Menlo, monospace;
+    font-size: 24rpx;
+    color: #1f2937;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.debug-btns {
+    display: flex;
+    gap: 16rpx;
+}
+
+.debug-vars {
+    margin-top: 20rpx;
+}
+
+.var-row {
+    display: flex;
+    gap: 16rpx;
+    font-family: Consolas, Menlo, monospace;
+    font-size: 24rpx;
+    line-height: 40rpx;
+}
+
+.var-name {
+    width: 150rpx;
+    color: #1d4ed8;
+}
+
+.var-type {
+    width: 170rpx;
+    color: #6b7280;
+}
+
+.var-value {
+    flex: 1;
+    color: #111827;
+    word-break: break-all;
+}
+
+.var-empty {
+    color: #9ca3af;
+    font-size: 24rpx;
+}
+
+.output-box {
+    min-height: 200rpx;
+    background: #1e1e1e;
+    border-radius: 12rpx;
+    padding: 20rpx;
+    box-sizing: border-box;
+
+    text {
+        color: #d4d4d4;
+        font-family: Consolas, Menlo, monospace;
+        font-size: 26rpx;
+        line-height: 1.6;
+        white-space: pre-wrap;
+        word-break: break-all;
+    }
+}
+
+/* ===== 欢迎指引弹层 ===== */
+.welcome-mask {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.55);
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome-card {
+    width: 620rpx;
+    max-height: 80vh;
+    overflow-y: auto;
+    background: #fff;
+    border-radius: 24rpx;
+    padding: 44rpx 40rpx 40rpx;
+    box-sizing: border-box;
+}
+
+.welcome-title {
+    font-size: 34rpx;
+    font-weight: bold;
+    color: #1f2937;
+    text-align: center;
+}
+
+.welcome-sub {
+    margin-top: 14rpx;
+    font-size: 24rpx;
+    color: #6b7280;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.welcome-section {
+    margin-top: 32rpx;
+    padding-bottom: 12rpx;
+    border-bottom: 1rpx solid #eef1f4;
+    font-size: 28rpx;
+    font-weight: bold;
+    color: #1e5fd6;
+}
+
+.welcome-step {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 18rpx;
+}
+
+.step-num {
+    flex-shrink: 0;
+    width: 36rpx;
+    height: 36rpx;
+    line-height: 36rpx;
+    border-radius: 50%;
+    background: #1f6feb;
+    color: #fff;
+    font-size: 20rpx;
+    text-align: center;
+    margin-right: 16rpx;
+}
+
+.step-text {
+    flex: 1;
+    font-size: 24rpx;
+    color: #374151;
+    line-height: 38rpx;
+}
+
+.welcome-tips {
+    margin-top: 26rpx;
+    padding: 18rpx 20rpx;
+    background: #f6f8fa;
+    border-radius: 12rpx;
+}
+
+.welcome-tip {
+    font-size: 22rpx;
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+.welcome-btn {
+    margin-top: 36rpx;
+    background: #1f6feb;
+    color: #fff;
+    font-size: 30rpx;
+    font-weight: bold;
+    text-align: center;
+    padding: 22rpx 0;
+    border-radius: 16rpx;
+}
+
+.welcome-more {
+    margin-top: 18rpx;
+    font-size: 22rpx;
+    color: #8c959f;
+    text-align: center;
+}
+
+.welcome-more-link {
+    color: #1e5fd6;
+}
+
+/* ===== 页面底部完整使用须知（可折叠） ===== */
+.notice-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 36rpx;
+    padding: 20rpx 24rpx;
+    background: #fff;
+    border: 1rpx solid #e1e5ea;
+    border-radius: 12rpx;
+}
+
+.notice-head-title {
+    font-size: 28rpx;
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.notice-head-sub {
+    font-size: 22rpx;
+    color: #8c959f;
+}
+
+.notice-card {
+    margin-top: 12rpx;
+    background: #fff;
+    border: 1rpx solid #e1e5ea;
+    border-radius: 12rpx;
+    padding: 28rpx 24rpx;
+}
+
+.notice-h {
+    margin-top: 26rpx;
+    font-size: 26rpx;
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.notice-h:first-child {
+    margin-top: 0;
+}
+
+.notice-p {
+    margin-top: 12rpx;
+    font-size: 24rpx;
+    color: #4b5563;
+    line-height: 1.7;
+}
+
+.notice-book {
+    margin-top: 22rpx;
+    font-size: 24rpx;
+    font-weight: bold;
+    color: #1e5fd6;
+}

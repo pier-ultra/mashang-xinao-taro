@@ -1,49 +1,24 @@
-# Logs
-logs
-*.log
-
-# Runtime data
-pids
-*.pid
-*.seed
-
-# Coverage
-lib-cov
-coverage
-.nyc_output
-
-# Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)
-.grunt
-
-# node-waf configuration
-.lock-wscript
-
-# Compiled binary addons (http://nodejs.org/api/addons.html)
-build/Release
-
 # ===== 依赖 =====
-node_modules
-
-*~
-
-*.exe
+node_modules/
 
 # ===== 构建产物 =====
-# lib/（TypeScript 编译输出）与 demo 编译产物可由 npm run build 重新生成，不入库
-# 注意锚定根目录：web/lib/ 是页面依赖的 Ace 编辑器，必须提交
-/lib/
-demo/*.js
-demo/*.js.map
+# dist/      Taro 编译输出（weapp/h5），由 npm run build:* 重新生成
+# engine/lib 引擎的 tsc 编译输出，由 npm run build:engine 重新生成
+dist/
+engine/lib/
 .tscache
-src/ast.js
-src/prepast.js
 
-# ===== dist/ 故意提交（不要忽略）=====
-# 根目录 dist/ 是引擎构建产物，web/dist/ 是页面引用的同一份副本。
-# 之所以提交：后续部署到 GitHub Pages 时，HTML 直接引用仓库里的 JS，
-# 克隆下来即可打开页面，国内访问 GitHub 也比访问 npm 方便。
+# pegjs 生成的解析器（由 npm run regen:parser 重新生成）
+engine/src/ast.js
+engine/src/prepast.js
 
-# ===== 系统杂项 =====
+# ===== 工具与本地私有配置 =====
+.swc/
+# 微信开发者工具的本地私有配置（含个人调试设置，不入库）
+project.private.config.json
+
+# ===== 日志与系统杂项 =====
+*.log
 .DS_Store
 Thumbs.db
 Desktop.ini
