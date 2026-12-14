@@ -21,7 +21,7 @@
 ## 技术栈
 
 - **Taro 4 + React**：一套代码构建微信小程序 / H5
-- **JSCPP 引擎**（`engine/` 目录内嵌 fork，基于 [JSCPP 2.0.9](https://github.com/felixhaox/JSCPP) 修改，MIT）：
+- **JSCPP 引擎**（`engine/` 目录内嵌 fork，基于 [JSCPP 2.0.9](https://github.com/felixhao28/JSCPP) 修改，MIT）：
   - 解析器由 PEG.js 0.9 生成（`npm run regen:parser`），语法文件在 `engine/pegjs/`
   - 转义处理去除了 `eval` 依赖，兼容小程序环境
   - 修复了字符串字面量内 `\n` 转义不被上游支持的问题
@@ -71,7 +71,7 @@ config/            Taro 构建配置
 
 ## 致谢与许可
 
-- 引擎基于 [JSCPP](https://github.com/felixhaox/JSCPP)（MIT，Copyright (c) 2015 Felix Hao）修改而来，完整协议见 [LICENSE](LICENSE)
+- 引擎基于 [JSCPP](https://github.com/felixhao28/JSCPP)（MIT，Copyright (c) 2015 Felix Hao）修改而来，完整协议见 [LICENSE](LICENSE)
 - 本项目其余部分以 [MIT 协议](LICENSE)开源
 
 ---
